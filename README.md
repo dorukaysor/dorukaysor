@@ -2,8 +2,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg">
-    <img alt="Doruk Aysor" src="./assets/name-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
+    <img alt="Doruk Aysor" src="./assets/light.svg" width="100%">
   </picture>
 </p>
 
