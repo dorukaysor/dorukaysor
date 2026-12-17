@@ -1,6 +1,11 @@
 <div align="center">
 
-# Hey, I'm Doruk 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg">
+    <img alt="Doruk Aysor" src="./assets/name-light.svg" width="100%">
+  </picture>
+</p>
 
 ```
 Frontend-focused developer and Computer Engineering student, building with NextJS & TypeScript.
